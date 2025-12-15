@@ -1,0 +1,7 @@
+build/
+.vscode/
+.idea/
+*.dat
+*.tmp
+*.user
+.DS_Store
